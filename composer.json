@@ -1,0 +1,20 @@
+{
+    "name": "mranidev/leetcode-php",
+    "description": "PHP Leetcode",
+    "type": "project",
+    "require": {
+        "phpunit/php-timer": "9.0.x-dev"
+    },
+    "autoload": {
+        "psr-4": {
+            "Leetcode\\": "leetcode/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Amine EL ALAOUI MRANI",
+            "email": "mranidev@proton.me"
+        }
+    ],
+    "minimum-stability": "dev"
+}
